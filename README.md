@@ -43,7 +43,7 @@ Power BI                      ▰ ▰ ▰ ▱ ▱
 | [Data Analysis with SQL](https://github.com/uyennguyen-dataanalytics/SQL-data-analysis-project) | Develop SQL-based analytics | SQL | Data Analysis | Completed
 | [Data Visualization with Python](https://github.com/uyennguyen-dataanalytics/Python-data-visualization) | Basic data visualization | Python | Data Visualization | Completed
 | [Dashboard A&E](https://dashboard-ae.streamlit.app/) | Dashboard with Streamlit | Python | Data Visualization | Completed
-| [Sales report](https://github.com/uyennguyen-dataanalytics/Sales-analysis-report) | [Placeholder] | Power BI | Data Visualization | Updating
+| [Sales reports](https://github.com/uyennguyen-dataanalytics/Sales-analysis-report) | Sales analysis reports | Power BI | Data Visualization | Updating
 | [Project] | [Placeholder] | Power Apps | App Development | Updating
 
 ## GitHub Stats
