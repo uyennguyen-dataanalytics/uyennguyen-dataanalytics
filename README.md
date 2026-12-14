@@ -39,13 +39,12 @@ Power BI                      ▰ ▰ ▰ ▱ ▱
 
 | Project | Description | Tools | Category | Status
 | --- | --- | --- | --- | ---
-| [Data Warehouse](https://github.com/uyennguyen-dataanalytics/SQL-data-warehouse-project) | Build mordern data warehouse using Medallion architecture | SQL | Data Engineering | Completed
+| [Data Warehouse](https://github.com/uyennguyen-dataanalytics/SQL-data-warehouse-project) | Build modern data warehouse using Medallion architecture | SQL | Data Engineering | Completed
 | [Data Analysis with SQL](https://github.com/uyennguyen-dataanalytics/SQL-data-analysis-project) | Develop SQL-based analytics | SQL | Data Analysis | Completed
 | [Data Visualization with Python](https://github.com/uyennguyen-dataanalytics/Python-data-visualization) | Basic data visualization | Python | Data Visualization | Completed
 | [Dashboard A&E](https://dashboard-ae.streamlit.app/) | Dashboard with Streamlit | Python | Data Visualization | Completed
 | [Sales reports](https://github.com/uyennguyen-dataanalytics/Sales-analysis-report) | Sales analysis reports | Power BI | Data Visualization | Updating
 | [Statistics with R] | [Placeholder] | R | Statistics, Data Analysis | Planning
-| [Project] | [Placeholder] | Power Apps | App Development | Updating
 
 ## GitHub Stats
 
